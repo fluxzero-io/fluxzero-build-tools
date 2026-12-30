@@ -1,0 +1,4 @@
+version: 1
+defaults:
+  commit-message:
+    prefix: chore(deps)

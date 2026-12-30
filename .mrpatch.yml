@@ -1,6 +1,0 @@
-version: 1
-defaults:
-  commit-message: {prefix: chore(deps)}
-  ecosystems:
-  - gradle
-  - github-actions
